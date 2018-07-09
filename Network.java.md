@@ -1,15 +1,10 @@
 # Network.java
 ## Fields
-### `Simulation sim`
-Contains a link to the Simulation instance (managing the simulation itself)
-### `ArrayList<Road> roads = new ArrayList<Road>()`
-Contains all Roads of the network.
-### `ArrayList<RoundAbout> roundAbouts = new ArrayList<RoundAbout>()`
-Contains all RoundAbouts of the network.
-### `ArrayList<CrossRoad> crossRoads = new ArrayList<CrossRoad>()`
-Contains all CrossRoads of the network.
-### `int cellWidth=10, cellHeight=cellWidth`
-Dimensions of a Cell in the simulation.
+- `Simulation sim` : contains a link to the Simulation instance (managing the simulation itself)
+- `ArrayList<Road> roads = new ArrayList<Road>()` : contains all Roads of the network.
+- `ArrayList<RoundAbout> roundAbouts = new ArrayList<RoundAbout>()` : contains all RoundAbouts of the network.
+- `ArrayList<CrossRoad> crossRoads = new ArrayList<CrossRoad>()` : contains all CrossRoads of the network.
+- `int cellWidth=10, cellHeight=cellWidth` : dimensions of a Cell in the simulation.
 
 ## Methods
 - `Network(Simulation sim)` : constructor of the Network, create the whole network
