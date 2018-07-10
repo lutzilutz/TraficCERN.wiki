@@ -1,3 +1,3 @@
-* Classes documentation
-* * a
-* * b
+Classes documentation
+* a
+* b
