@@ -20,5 +20,5 @@ Packages :
   * [MouseManager.java](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java)
   * [UIImageButton.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UIImageButton.java)
   * [UIManager.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UIManager.java)
-  * [UIObject.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UIObject.java)
+  * [UIObject.java](https://github.com/lutzilutz/TraficCERN/wiki/UIObject.java)
   * [UITextButton.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UITextButton.java)
