@@ -14,7 +14,7 @@ Packages :
   * [Display.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Display.java)
   * [ImageLoader.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/ImageLoader.java)
   * [SpriteSheet.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/SpriteSheet.java)
-  * [Text.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Text.java)
+  * [Text.java](https://github.com/lutzilutz/TraficCERN/wiki/Text.java)
 - ui
   * [ClickListener.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/ClickListener.java)
   * [MouseManager.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java)
