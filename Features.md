@@ -14,4 +14,4 @@ You can change the display mode of the network.
 
 Here is some of the mode you can display :
 
-![Display mode comparison](https://github.com/lutzilutz/TraficCERN/blob/master/Docs/Wiki_rsc/mode_comparison.png)
+![Display mode comparison](https://github.com/lutzilutz/TraficCERN/blob/master/Docs/Wiki_rsc/mode_comparison.png) (wire, color+wire, vanilla, color, IDs)
