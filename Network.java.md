@@ -5,11 +5,23 @@ Represents the road network. Contains all roads, round-abouts, crossroads and ve
 - `ArrayList<RoundAbout> roundAbouts = new ArrayList<RoundAbout>()` : contains all RoundAbouts of the network.
 - `ArrayList<CrossRoad> crossRoads = new ArrayList<CrossRoad>()` : contains all CrossRoads of the network.
 - `int cellWidth=10, cellHeight=cellWidth` : dimensions of a Cell in the simulation.
+- `boolean drawWire = true` : tells if cells borders are rendered
+- `boolean drawColors = true` : tells if color codes are rendered
+- `boolean drawRoadID = false` : tells if roads IDs are rendered
 ### Methods
 - `Network(Simulation sim)` : constructor of the Network, create the whole network
-- `void display()` : display the network in the terminal, and the vehicles
-- `void renderBG(Graphics g)` : render the background (network cells) before simulation, save it in a BufferedImage
-- `void render(Graphics g)` : render the vehicles at a given time
-- `void evolve()` : change the state of each Cell with their `nextState` field
-- `void computeEvolution()` : compute the next state of each Cell
-- `void addRoadtoRoads(Road r)` : ?
+- `void switchDrawWire()` : switch the value of `drawWire`
+- `void switchDrawColors()` : switch the value of `drawColors`
+- `void switchDrawRoadID()` : switch the value of `drawRoadID`
+- `Simulation getSimulation()` : getter for `sim`
+- `ArrayList<CrossRoad> getCrossRoads()` : getter for `crossRoads`
+- `ArrayList<Road> getRoads()` : getter for `roads`
+- `ArrayList<RoundAbout> getRoundAbouts()` : getter for `roundAbouts`
+- `boolean getDrawWire()` : getter for `drawWire`
+- `boolean getDrawColors()` : getter for `drawColors`
+- `boolean getDrawRoadID()` : getter for `drawRoadID`
+- `void addRoadtoRoads(Road r)` : add the road `r` to the array list `roads`
+- `int getCellWidth()` : getter for `cellWidth`
+- `void setCellWidth(int cellWidth)` : setter for `cellWidth`
+- `int getCellHeight()` : getter for `cellHeight`
+- `void setCellHeight(int cellHeight)` : setter for `cellHeight`
