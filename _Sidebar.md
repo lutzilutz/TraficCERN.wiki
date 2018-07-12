@@ -10,7 +10,7 @@ Packages :
   * [RoundAbout.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/RoundAbout.java)
   * [Vehicle.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Vehicle.java)
 - graphics
-  * [Assets.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Assets.java)
+  * [Assets.java](https://github.com/lutzilutz/TraficCERN/wiki/Assets.java)
   * [Display.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Display.java)
   * [ImageLoader.java](https://github.com/lutzilutz/TraficCERN/wiki/ImageLoader.java)
   * [SpriteSheet.java](https://github.com/lutzilutz/TraficCERN/wiki/SpriteSheet.java)
