@@ -11,7 +11,7 @@ Packages :
   * [Vehicle.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Vehicle.java)
 - graphics
   * [Assets.java](https://github.com/lutzilutz/TraficCERN/wiki/Assets.java)
-  * [Display.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Display.java)
+  * [Display.java](https://github.com/lutzilutz/TraficCERN/wiki/Display.java)
   * [ImageLoader.java](https://github.com/lutzilutz/TraficCERN/wiki/ImageLoader.java)
   * [SpriteSheet.java](https://github.com/lutzilutz/TraficCERN/wiki/SpriteSheet.java)
   * [Text.java](https://github.com/lutzilutz/TraficCERN/wiki/Text.java)
