@@ -1,4 +1,4 @@
-Represents the road network. Contains all roads, round-abouts, crossroads and vehicles, render it, and compute the network evolution.
+Represents the road network. Builds the network, roads, round-abouts and crossroads.
 ### Fields
 - `Simulation sim` : contains a link to the Simulation instance (managing the simulation itself)
 - `ArrayList<Road> roads = new ArrayList<Road>()` : contains all Roads of the network.
