@@ -21,5 +21,5 @@ Packages :
   * [UIImageButton.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UIImageButton.java)
   * [UIManager.java](https://github.com/lutzilutz/TraficCERN/wiki/UIManager.java)
   * [UIObject.java](https://github.com/lutzilutz/TraficCERN/wiki/UIObject.java)
-  * [UITextButton.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/UITextButton.java)
+  * [UITextButton.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextButton.java)
   * [UITextSwitch.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextSwitch.java)
