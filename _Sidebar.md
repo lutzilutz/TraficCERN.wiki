@@ -1,6 +1,5 @@
-[Features](https://github.com/lutzilutz/TraficCERN/wiki/Features)
-
-Packages :
+### [Features](https://github.com/lutzilutz/TraficCERN/wiki/Features)
+### Packages :
 - main
   * [Main.java](https://github.com/lutzilutz/TraficCERN/wiki/Main.java)
   * [Network.java](https://github.com/lutzilutz/TraficCERN/wiki/Network.java)
