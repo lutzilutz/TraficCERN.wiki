@@ -2,7 +2,6 @@
 ### Packages :
 - main
   * [Main.java](https://github.com/lutzilutz/TraficCERN/wiki/Main.java)
-  * [Network.java](https://github.com/lutzilutz/TraficCERN/wiki/Network.java)
   * [Simulation.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Simulation.java)
 - elements
   * [Cell.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Cell.java)
@@ -16,6 +15,10 @@
   * [ImageLoader.java](https://github.com/lutzilutz/TraficCERN/wiki/ImageLoader.java)
   * [SpriteSheet.java](https://github.com/lutzilutz/TraficCERN/wiki/SpriteSheet.java)
   * [Text.java](https://github.com/lutzilutz/TraficCERN/wiki/Text.java)
+- network
+  * [Network.java](https://github.com/lutzilutz/TraficCERN/wiki/Network.java)
+  * [NetworkComputing.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkComputing.java)
+  * [NetworkRendering.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkRendering.java)
 - ui
   * [ClickListener.java](https://github.com/lutzilutz/TraficCERN/wiki/ClickListener.java)
   * [MouseManager.java](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java)
