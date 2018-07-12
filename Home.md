@@ -1,1 +1,1 @@
-Welcome to the TraficCERN wiki!
+Welcome to the TraficCERN wiki ! Here you'll find a page for each Java class, with description for every field and method of the class. We do not provide any explanation for the native Java packages (e.g. `java.awt`).
