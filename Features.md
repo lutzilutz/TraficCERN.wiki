@@ -1,3 +1,7 @@
+## Key shortcuts
+- left, right, up, down : move the simulation on the screen
+- space : reset simulation position
+## Buttons
 ### Controls
 You can control the simulation : pause it, moving forward step-by-step, or restart the simulation.
 ### Speed
