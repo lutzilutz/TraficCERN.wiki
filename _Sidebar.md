@@ -7,7 +7,7 @@
   * [Cell.java](https://github.com/lutzilutz/TraficCERN/wiki/Cell.java)
   * [Connection.java](https://github.com/lutzilutz/TraficCERN/wiki/Connection.java)
   * [CrossRoad.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/CrossRoad.java)
-  * [Direction.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Direction.java)
+  * [Direction.java](https://github.com/lutzilutz/TraficCERN/wiki/Direction.java)
   * [Ride.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Ride.java)
   * [Road.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Road.java)
   * [RoundAbout.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/RoundAbout.java)
