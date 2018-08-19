@@ -22,7 +22,7 @@
   * [KeyManager.java](https://github.com/lutzilutz/TraficCERN/wiki/KeyManager.java)
   * [MouseManager.java](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java)
 - network
-  * [AllNetworkRides.java](https://github.com/lutzilutz/TraficCERN/wiki/AllNetworkRides.java)
+  * [AllNetworkRides.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/AllNetworkRides.java)
   * [Network.java](https://github.com/lutzilutz/TraficCERN/wiki/Network.java)
   * [NetworkComputing.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkComputing.java)
   * [NetworkRendering.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkRendering.java)
