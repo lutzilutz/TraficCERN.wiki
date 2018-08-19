@@ -11,7 +11,7 @@
   * [Ride.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Ride.java)
   * [Road.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Road.java)
   * [RoundAbout.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/RoundAbout.java)
-  * [Vehicle.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Vehicle.java)
+  * [Vehicle.java](https://github.com/lutzilutz/TraficCERN/wiki/Vehicle.java)
 - graphics
   * [Assets.java](https://github.com/lutzilutz/TraficCERN/wiki/Assets.java)
   * [Display.java](https://github.com/lutzilutz/TraficCERN/wiki/Display.java)
