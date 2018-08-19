@@ -5,7 +5,7 @@
   * [Simulation.java](https://github.com/lutzilutz/TraficCERN/wiki/Simulation.java)
 - elements
   * [Cell.java](https://github.com/lutzilutz/TraficCERN/wiki/Cell.java)
-  * [Connection.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Connection.java)
+  * [Connection.java](https://github.com/lutzilutz/TraficCERN/wiki/Connection.java)
   * [CrossRoad.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/CrossRoad.java)
   * [Direction.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Direction.java)
   * [Ride.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Ride.java)
@@ -32,11 +32,10 @@
   * [State.java](https://github.com/lutzilutz/TraficCERN/wiki/State.java)
 - ui
   * [ClickListener.java](https://github.com/lutzilutz/TraficCERN/wiki/ClickListener.java)
-  * [MouseManager.java](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java)
   * [UIImageButton.java](https://github.com/lutzilutz/TraficCERN/wiki/UIImageButton.java)
   * [UIManager.java](https://github.com/lutzilutz/TraficCERN/wiki/UIManager.java)
   * [UIObject.java](https://github.com/lutzilutz/TraficCERN/wiki/UIObject.java)
   * [UITextButton.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextButton.java)
   * [UITextSwitch.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextSwitch.java)
 - utils
-  * [ClickListener.java](https://github.com/lutzilutz/TraficCERN/wiki/Utils.java)
+  * [Utils.java](https://github.com/lutzilutz/TraficCERN/wiki/Utils.java)
