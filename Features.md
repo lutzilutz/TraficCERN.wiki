@@ -4,6 +4,8 @@
 - a, d : rotate the simulation on the screen
 - s : reset simulation rotation
 ## Buttons
+### Exit
+You can stop and exit the simulation and go back to the main menu.
 ### Controls
 You can control the simulation : pause it, moving forward step-by-step, or restart the simulation.
 ### Speed
