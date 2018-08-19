@@ -2,7 +2,7 @@
 ### Packages :
 - main
   * [Main.java](https://github.com/lutzilutz/TraficCERN/wiki/Main.java)
-  * [Simulation.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Simulation.java)
+  * [Simulation.java](https://github.com/lutzilutz/TraficCERN/wiki/Simulation.java)
 - elements
   * [Cell.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Cell.java)
   * [Connection.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/Connection.java)
