@@ -2,4 +2,4 @@ Welcome to the TraficCERN wiki ! Here you'll find a page for each Java class, wi
 
 Here is a screenshot of the actual software's design :
 
-![screenshot of the software](https://github.com/lutzilutz/TraficCERN/blob/master/Docs/Wiki_rsc/screenshots_1.png)
+![screenshot of the software](https://github.com/lutzilutz/TraficCERN/blob/master/Docs/Wiki_rsc/screenshot_simulator.png)
