@@ -3,7 +3,7 @@
 - [Settings](https://github.com/lutzilutz/TraficCERN/wiki/Settings)
 - [Simulation](https://github.com/lutzilutz/TraficCERN/wiki/Simulation)
 - [Other features](https://github.com/lutzilutz/TraficCERN/wiki/Other-features)
-### Code
+### Source code
 - data
   * [DataManager.java](https://github.com/lutzilutz/TraficCERN/wiki/DataManager.java) (TODO)
   * [ExpVarCalculator.java](https://github.com/lutzilutz/TraficCERN/wiki/ExpVarCalculator.java) (TODO)
