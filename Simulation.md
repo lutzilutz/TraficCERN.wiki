@@ -10,7 +10,7 @@ You can choose one the five speeds of simulation : real-time, 20x, 100x, 2000x a
 The exit button will ask your confirmation before exiting the simulation because it will not keep the actual network and data in memory.
 
 ### Visuals
-The 6 bottom buttons let you tweak the graphics. The first 5 are debug tools, but the last button can be interesting outside of debugging. From the left to the right : you can display the color code of the cells (start, end, and connected or not), display the wire of the network in which you can differentiate the individual cells, show the `ID` of the road element (_debug_) and their name as variables in the code (_debug_).
+The 6 bottom buttons let you tweak the graphics. The first 5 are debug tools, but the last button can be interesting outside of debugging. From the left to the right : you can display the color code of the cells (start, end, and connected or not), display the wire of the network in which you can differentiate the individual cells, show the `ID` of the road element and their name as variables in the code.
 
 Here are some of the combination you can choose :
 
