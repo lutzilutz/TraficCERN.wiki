@@ -2,7 +2,7 @@
 - [Menu](https://github.com/lutzilutz/TraficCERN/wiki/Menu)
 - [Settings](https://github.com/lutzilutz/TraficCERN/wiki/Settings)
 - [Simulation](https://github.com/lutzilutz/TraficCERN/wiki/Simulation)
-- [Features](https://github.com/lutzilutz/TraficCERN/wiki/Features)
+- [Other features](https://github.com/lutzilutz/TraficCERN/wiki/Features)
 ### Code
 - data
   * [DataManager.java](https://github.com/lutzilutz/TraficCERN/wiki/DataManager.java) (TODO)
