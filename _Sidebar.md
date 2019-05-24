@@ -4,11 +4,11 @@
 - [Simulation](https://github.com/lutzilutz/TraficCERN/wiki/Simulation)
 - [Other features](https://github.com/lutzilutz/TraficCERN/wiki/Other-features)
 ### Source code
-- data
+- data/
   * [DataManager.java](https://github.com/lutzilutz/TraficCERN/wiki/DataManager.java) (TODO)
   * [ExpVarCalculator.java](https://github.com/lutzilutz/TraficCERN/wiki/ExpVarCalculator.java) (TODO)
   * [VehicleCounter.java](https://github.com/lutzilutz/TraficCERN/wiki/VehicleCounter.java) (TODO)
-- elements
+- elements/
   * [Cell.java](https://github.com/lutzilutz/TraficCERN/wiki/Cell.java) (TODO)
   * [Connection.java](https://github.com/lutzilutz/TraficCERN/wiki/Connection.java) (TODO)
   * [CrossRoad.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/CrossRoad.java) (TODO)
@@ -21,29 +21,29 @@
   * [RoundAbout.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/RoundAbout.java) (TODO)
   * [TrafficLightsSystem.java](https://github.com/lutzilutz/TraficCERN/wiki/TrafficLightsSystem.java) (TODO)
   * [Vehicle.java](https://github.com/lutzilutz/TraficCERN/wiki/Vehicle.java) (TODO)
-- graphics
+- graphics/
   * [Assets.java](https://github.com/lutzilutz/TraficCERN/wiki/Assets.java) (TODO)
   * [Display.java](https://github.com/lutzilutz/TraficCERN/wiki/Display.java) (TODO)
   * [ImageLoader.java](https://github.com/lutzilutz/TraficCERN/wiki/ImageLoader.java) (TODO)
   * [SpriteSheet.java](https://github.com/lutzilutz/TraficCERN/wiki/SpriteSheet.java) (TODO)
   * [Text.java](https://github.com/lutzilutz/TraficCERN/wiki/Text.java) (TODO)
-- input
+- input/
   * [KeyManager.java](https://github.com/lutzilutz/TraficCERN/wiki/KeyManager.java) (TODO)
   * [MouseManager.java](https://github.com/lutzilutz/TraficCERN/wiki/MouseManager.java) (TODO)
-- main
+- main/
   * [Main.java](https://github.com/lutzilutz/TraficCERN/wiki/Main.java) (TODO)
   * [Simulation.java](https://github.com/lutzilutz/TraficCERN/wiki/Simulation.java) (TODO)
-- network
+- network/
   * [AllNetworkRides.java (empty)](https://github.com/lutzilutz/TraficCERN/wiki/AllNetworkRides.java) (TODO)
   * [Network.java](https://github.com/lutzilutz/TraficCERN/wiki/Network.java) (TODO)
   * [NetworkComputing.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkComputing.java) (TODO)
   * [NetworkRendering.java](https://github.com/lutzilutz/TraficCERN/wiki/NetworkRendering.java) (TODO)
-- states
+- states/
   * [MenuState.java](https://github.com/lutzilutz/TraficCERN/wiki/MenuState.java) (TODO)
   * [SimSettingsState.java](https://github.com/lutzilutz/TraficCERN/wiki/SimSettingsState.java) (TODO)
   * [SimState.java](https://github.com/lutzilutz/TraficCERN/wiki/SimState.java) (TODO)
   * [State.java](https://github.com/lutzilutz/TraficCERN/wiki/State.java) (TODO)
-- ui
+- ui/
   * [ClickListener.java](https://github.com/lutzilutz/TraficCERN/wiki/ClickListener.java) (TODO)
   * [UIImageButton.java](https://github.com/lutzilutz/TraficCERN/wiki/UIImageButton.java) (TODO)
   * [UIManager.java](https://github.com/lutzilutz/TraficCERN/wiki/UIManager.java) (TODO)
@@ -53,7 +53,7 @@
   * [UISliderTriple.java](https://github.com/lutzilutz/TraficCERN/wiki/UISliderTriple.java) (TODO)
   * [UITextButton.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextButton.java) (TODO)
   * [UITextSwitch.java](https://github.com/lutzilutz/TraficCERN/wiki/UITextSwitch.java) (TODO)
-- utils
+- utils/
   * [Defaults.java](https://github.com/lutzilutz/TraficCERN/wiki/Defaults.java) (TODO)
   * [OriginDestinationCalculator.java](https://github.com/lutzilutz/TraficCERN/wiki/OriginDestinationCalculator.java) (TODO)
   * [SortByPos.java](https://github.com/lutzilutz/TraficCERN/wiki/SortByPos.java) (TODO)
